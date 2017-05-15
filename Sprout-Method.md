@@ -1,5 +1,3 @@
-## Sprout Method
-
 > “I need to change a monster method, and I can’t write tests for it”
 
 ## How To Implement: 
