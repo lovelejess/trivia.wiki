@@ -8,4 +8,4 @@
 * Notes from: [Working Effectively With Legacy Code, Michael Feathers](https://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052)
 * Code Borrowed from: https://github.com/jbrains/trivia
 
-First Up: [Characterization Tests](https://github.com/lovelejess/trivia/wiki/Characterization-Tests)
+**First Up: **[Characterization Tests](https://github.com/lovelejess/trivia/wiki/Characterization-Tests)
