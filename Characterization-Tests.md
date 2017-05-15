@@ -1,5 +1,3 @@
-## Characterization Tests
-
 > “I need to make a change, but I don’t know what tests to write”
 
 * Tests that document the actual current behavior of the system
