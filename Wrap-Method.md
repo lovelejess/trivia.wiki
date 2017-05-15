@@ -1,17 +1,12 @@
 ## Wrap Method
 
-> “I need to make a change, but I don’t know what tests to write”
-
-* Tests that document the actual current behavior of the system
-* Used to preserve behavior
+> “ BLAH BLAH BLAH”
 
 ## How To Implement: 
 
-1. Use a piece of code in a test harness
-2. Write an assertion that you know will fail
-3. Let the failure tell you what the behavior is
-4. Change the test so that it expects the behavior that the code produces
-5. Repeat.
+1. 
+1.
+1.
 
 ## Try It Out!
-* Write a characterization test using the method above to describe what the `wrongAnswer` and `roll` method does
+* 
