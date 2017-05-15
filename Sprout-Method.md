@@ -13,3 +13,4 @@
 ## Try It Out!
 * The customer wants the trivia game to include questions about Rock. Try to add this functionality by using the sprout method.
 
+**Next Up:** [Wrap Method](https://github.com/lovelejess/trivia/wiki/Wrap-Method)
