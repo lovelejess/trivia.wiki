@@ -1,0 +1,2 @@
+* Notes from: [Working Effectively With Legacy Code, Michael Feathers](https://www.amazon.com/Working-Effectively-Legacy-Michael-Feathers/dp/0131177052)
+* Code Borrowed from: https://github.com/jbrains/trivia
