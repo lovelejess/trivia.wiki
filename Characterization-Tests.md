@@ -13,3 +13,5 @@
 
 ## Try It Out!
 * Write a characterization test using the method above to describe what the `wrongAnswer` and `roll` method does
+
+**Next Up:** [Sprout Method](https://github.com/lovelejess/trivia/wiki/Sprout-Method)
