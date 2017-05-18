@@ -11,6 +11,7 @@
 7. Make the test pass!
 
 ## Try It Out!
-* The customer wants the trivia game to include questions about Rock. Try to add this functionality by using the sprout method.
+* Oh no!! There's a defect in the game! If a player ever gets in the penalty box, then he or she will never have a chance at winning the game! Fix this defect by using the sprout method so that if a player does get put in the penalty box then he or she will have a chance at winning!  
+
 
 **Next Up:** [Wrap Method](https://github.com/lovelejess/trivia/wiki/Wrap-Method)
