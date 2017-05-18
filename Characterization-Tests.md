@@ -1,4 +1,4 @@
-> “I need to make a change, but I don’t know what tests to write”
+> “Okay, so we need tests- how do we write them?"
 
 * Tests that document the actual current behavior of the system
 * Used to preserve behavior
@@ -12,6 +12,6 @@
 5. Repeat.
 
 ## Try It Out!
-* Write a characterization test using the method above to describe what the `wasCorrectlyAnswered` and `roll` method does
+* Write a characterization test using the method above to describe what the `roll` method does. Make sure that the output of the game is tested.
 
-**Next Up:** [Sprout Method](https://github.com/lovelejess/trivia/wiki/Sprout-Method)
+**Next Up:** []()
