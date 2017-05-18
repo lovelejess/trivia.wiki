@@ -6,4 +6,4 @@
 
 
 
-**First Up:** [Characterization Tests](https://github.com/lovelejess/trivia/wiki/Characterization-Tests)
+**First Up:** [Characterization Tests](https://github.com/lovelejess/trivia/wiki/Sprout-Method)
