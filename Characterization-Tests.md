@@ -13,5 +13,3 @@
 
 ## Try It Out!
 * Write a characterization test using the method above to describe what the `roll` method does. Make sure that the output of the game is tested.
-
-**Next Up:** []()
