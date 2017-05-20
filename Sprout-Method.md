@@ -14,4 +14,4 @@
 * Oh no!! There's a defect in the game! If a player ever gets in the penalty box, then he or she will never have a chance at winning the game! Fix this defect by using the sprout method so that if a player does get put in the penalty box then he or she will have a chance at winning!  
 
 
-**Next Up:** [Characterization Tests](Characterization-Tests)
+**Next Up:** [Hidden Dependencies](Hidden-Dependencies)
